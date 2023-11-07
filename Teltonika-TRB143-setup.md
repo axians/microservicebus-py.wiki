@@ -8,6 +8,7 @@ opkg update
 opkg install python3-pip
 opkg install python3-gobject
 opkg install python3-psutil
+opkg install bash
 opkg install python3-ubus
 ```
 4. Install pip packages:
