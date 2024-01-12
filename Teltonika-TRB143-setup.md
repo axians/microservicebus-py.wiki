@@ -36,7 +36,7 @@ start() {
 
 stop() {
         echo stopping microservicebus-py
-        kill -9 $(ps | grep {microservicebus} | awk '{ print $1 }')
+        kill -9 $(ps | grep microservicebus-py | awk '{ print $1 }')
 }
 ```
 
