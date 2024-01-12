@@ -1,3 +1,41 @@
+## Initial configuration
+1. Plug in the TRB143 to your laptop
+2. Open a browser and navigate to 192.168.2.1
+3. Log into the portal using credentials specified on the back of the gateway
+
+### System setup
+1. Navigate to `System`=>`Access Cotrol`
+2. Check *Enable SSH access*, *Remote SSH access* and *Enable CLI*
+3. Hit Save & apply
+
+### Network settings
+1. Navigate to `Network` => `WAN`
+2. Select *Advanced* from the top menu
+3. Click *Edit* *lan_to_wan*
+
+`General settings`
+
+* Enable 
+
+`Advanced settings`
+
+* Enable *Use default gateway*
+
+`Physical settings`
+
+* Enable Bridge interfaces
+
+**Reboot and log in**
+
+
+### Service setup
+1. Navigate to `Services` => `M-Mbus`
+2. Enable M-Bus settings
+
+### Install Python
+1. Navigate to `System` => `Packet Manager`
+2. Add (+) **Python3**
+
 ### Install dependancies
 1. Install Python from the web ui
 2. Update opkg
