@@ -11,22 +11,17 @@
 ### Network settings
 1. Navigate to `Network` => `WAN`
 2. Select *Advanced* from the top menu
-3. Click *Edit* *lan_to_wan*
+3. Type "wan" in INTERFACE NAME and hit *ADD*
 
-`General settings`
+#### General settings
+Enable: On
+Protocol: DHCP
 
-* Enable 
+#### Advanced settings
+Use default gateway: On
 
-`Advanced settings`
-
-* Enable *Use default gateway*
-
-`Physical settings`
-
-* Enable Bridge interfaces
-
-**Reboot and log in**
-
+#### Physical settings
+Interface: br-lan
 
 ### Service setup
 1. Navigate to `Services` => `M-Mbus`
