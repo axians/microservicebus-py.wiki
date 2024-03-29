@@ -23,6 +23,8 @@ Use default gateway: On
 #### Physical settings
 Interface: br-lan
 
+4. Navigate to `Network` => `DNS`
+5. Set DNS forwardings to 8.8.8.8
 ### Service setup
 1. Navigate to `Services` => `M-Mbus`
 2. Enable M-Bus settings
